@@ -23,6 +23,7 @@ import androidx.core.app.ActivityCompat;
 import androidx.core.content.ContextCompat;
 import androidx.fragment.app.Fragment;
 
+import com.anuradha.waggy.BuildConfig;
 import com.google.android.gms.location.FusedLocationProviderClient;
 import com.google.android.gms.location.LocationCallback;
 import com.google.android.gms.location.LocationRequest;
@@ -460,7 +461,8 @@ public class AddressFragment extends Fragment implements OnMapReadyCallback {
         String origin = start.latitude + "," + start.longitude;
         String destination = end.latitude + "," + end.longitude;
 
-        String key = "AIzaSyAIRQHhy8GudAiWtvpeYKM3BZFmA6eeO8w";
+//        String key = "AIzaSyAIRQHhy8GudAiWtvpeYKM3BZFmA6eeO8w";
+        String key = BuildConfig.MAPS_API_KEY;
 
         DirectionApi api = RetrofitClient.getClient().create(DirectionApi.class);
 
